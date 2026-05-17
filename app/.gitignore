@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+.env
+
+app/chroma_db/
+
+*.pyc
+*.pyo
+
+.vscode/
+
+cache.db
